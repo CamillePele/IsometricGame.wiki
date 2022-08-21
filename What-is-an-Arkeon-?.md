@@ -1,5 +1,3 @@
-# What is an arkeon ?
-
 ## Short description:
 An arkeon is a tame creature that is both wild and friendly to humans
 
